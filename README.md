@@ -1,3 +1,5 @@
+
+
 This project is deprecated and unmaintained. Proceed with caution!
 
 Phoenix
@@ -76,7 +78,7 @@ Wishlist
 ### Meta helpers
 
 - Quicker git repo checks; making an HTTP request takes too long
-- Maybe mirror some of the aptitude packages?
+- Maybe mirror some of the apt packages?
 
 ### System services / setup
 
